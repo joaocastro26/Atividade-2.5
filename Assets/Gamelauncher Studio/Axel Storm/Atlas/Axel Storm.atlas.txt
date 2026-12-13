@@ -1,0 +1,75 @@
+Axel Storm.png
+size:2048,2048
+filter:Linear,Linear
+pma:true
+FlameThrower_Shoot
+bounds:692,148,607,268
+GrandeLauncher
+bounds:1334,1174,607,268
+Gun_Type2
+bounds:1334,904,607,268
+Gun_Type3
+bounds:1334,1444,666,286
+Gun_Type3 - 1
+bounds:1334,1732,666,286
+Gun_flash1
+bounds:1090,22,148,124
+Gun_flash2
+bounds:1910,218,144,111
+rotate:90
+Knife
+bounds:692,2,144,396
+rotate:90
+MachineGun
+bounds:1334,634,607,268
+RocketLauncher
+bounds:1334,364,607,268
+Sniper
+bounds:1301,94,607,268
+body
+bounds:2,10,406,688
+rotate:90
+cloth_cover
+bounds:1910,81,135,117
+rotate:90
+eye_closed
+bounds:2,1219,664,799
+ha
+bounds:2,418,664,799
+head
+bounds:668,418,664,799
+head - 1
+bounds:668,1219,664,799
+
+Axel Storm_2.png
+size:2048,1024
+filter:Linear,Linear
+pma:true
+Gun_Type1
+bounds:1785,693,329,208
+rotate:90
+L_arm
+bounds:2,2,260,480
+L_leg
+bounds:1420,835,187,363
+rotate:90
+Laser Gun
+bounds:611,353,329,208
+Machete
+bounds:924,785,237,494
+rotate:90
+MiniLaser
+bounds:577,143,329,208
+R_arm
+bounds:264,23,311,459
+R_arm - 1
+bounds:611,563,311,459
+R_leg
+bounds:924,600,183,374
+rotate:90
+Uzi
+bounds:942,390,329,208
+chainsaw
+bounds:2,484,607,268
+chainsaw -1
+bounds:2,754,607,268

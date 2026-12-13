@@ -1,0 +1,1354 @@
+fileFormatVersion: 2
+guid: 29416f833f9757a469150f54c843a3af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6002096375876220907
+    second: Axel Storm_0
+  - first:
+      213: 7278519447921542042
+    second: Axel Storm_1
+  - first:
+      213: 1064522804860508612
+    second: Axel Storm_2
+  - first:
+      213: -5709021101388197075
+    second: Axel Storm_3
+  - first:
+      213: -5843289557059347324
+    second: Axel Storm_4
+  - first:
+      213: -2383201319650564955
+    second: Axel Storm_5
+  - first:
+      213: -8613468106292911033
+    second: Axel Storm_6
+  - first:
+      213: 6760739668667844393
+    second: Axel Storm_7
+  - first:
+      213: 2846491654144164707
+    second: Axel Storm_8
+  - first:
+      213: 7240466125121351851
+    second: Axel Storm_9
+  - first:
+      213: -6560331539955922979
+    second: Axel Storm_10
+  - first:
+      213: -7827387616080038138
+    second: Axel Storm_11
+  - first:
+      213: -1074249240249271150
+    second: Axel Storm_12
+  - first:
+      213: 5896257086352264783
+    second: Axel Storm_13
+  - first:
+      213: 3263923150592532891
+    second: Axel Storm_14
+  - first:
+      213: 7344355077450934408
+    second: Axel Storm_15
+  - first:
+      213: 6310511619689170648
+    second: Axel Storm_16
+  - first:
+      213: -2847744335668956856
+    second: Axel Storm_17
+  - first:
+      213: -8423945565962881476
+    second: Axel Storm_18
+  - first:
+      213: 2200975322704686985
+    second: Axel Storm_19
+  - first:
+      213: 5818068910413685000
+    second: Axel Storm_20
+  - first:
+      213: 2251805970647583725
+    second: Axel Storm_21
+  - first:
+      213: 7403263003801075645
+    second: Axel Storm_22
+  - first:
+      213: 2398345135633447076
+    second: Axel Storm_23
+  - first:
+      213: 2337428137263819331
+    second: Axel Storm_24
+  - first:
+      213: -4302695147689629534
+    second: Axel Storm_25
+  - first:
+      213: 5214122142279062389
+    second: Axel Storm_26
+  - first:
+      213: -2220122798674991658
+    second: Axel Storm_27
+  - first:
+      213: 7142900171203275712
+    second: Axel Storm_28
+  - first:
+      213: 8032796973004940132
+    second: Axel Storm_29
+  - first:
+      213: 2603364287280760330
+    second: Axel Storm_30
+  - first:
+      213: 8849717941935405969
+    second: Axel Storm_31
+  - first:
+      213: 6832403413383083010
+    second: Axel Storm_32
+  - first:
+      213: -6936660057254042547
+    second: Axel Storm_33
+  - first:
+      213: 6948131606494421597
+    second: Axel Storm_34
+  - first:
+      213: -7406243939503576546
+    second: Axel Storm_35
+  - first:
+      213: 8484255502093962161
+    second: Axel Storm_36
+  - first:
+      213: 7055803093769097077
+    second: Axel Storm_37
+  - first:
+      213: 8322424700182382816
+    second: Axel Storm_38
+  - first:
+      213: 6087551655777883336
+    second: Axel Storm_39
+  - first:
+      213: 5629680816611846127
+    second: Axel Storm_40
+  - first:
+      213: 2743011065944106608
+    second: Axel Storm_41
+  - first:
+      213: 3935229368468870580
+    second: Axel Storm_42
+  - first:
+      213: 487760697280527192
+    second: Axel Storm_43
+  - first:
+      213: 5559353644718653507
+    second: Axel Storm_44
+  - first:
+      213: 5669493001150039653
+    second: Axel Storm_45
+  - first:
+      213: 3481814782064538605
+    second: Axel Storm_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Axel Storm_0
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1656
+        width: 573
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7f2c77adabb4350800000000000000
+      internalID: 6002096375876220907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_1
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 1901
+        width: 381
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93c228efde720560800000000000000
+      internalID: 7278519447921542042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_2
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 2021
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c95307d9d1f5ce00800000000000000
+      internalID: 1064522804860508612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_3
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1631
+        width: 521
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d231c845e8b75c0b0800000000000000
+      internalID: -5709021101388197075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_4
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 1685
+        width: 556
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c5abf5b1778eea0800000000000000
+      internalID: -5843289557059347324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_5
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 1834
+        width: 119
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a46cf9c60b2deed0800000000000000
+      internalID: -2383201319650564955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_6
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 1816
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7442148b460d67880800000000000000
+      internalID: -8613468106292911033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_7
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1645
+        width: 66
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927c6d1a8e8f2dd50800000000000000
+      internalID: 6760739668667844393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_8
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1659
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363806df315c08720800000000000000
+      internalID: 2846491654144164707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_9
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 1656
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba07b14449d4b7460800000000000000
+      internalID: 7240466125121351851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_10
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1659
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7c228f83505f4a0800000000000000
+      internalID: -6560331539955922979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_11
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 1415
+        width: 573
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607f1483f688f5390800000000000000
+      internalID: -7827387616080038138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_12
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1631
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c75b2f1008711f0800000000000000
+      internalID: -1074249240249271150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_13
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 835
+        width: 582
+        height: 684
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e08609496b3d150800000000000000
+      internalID: 5896257086352264783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_14
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 883
+        width: 513
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91ed3dffc8cb4d20800000000000000
+      internalID: 3263923150592532891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_15
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 1145
+        width: 552
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888acc7e7046ce560800000000000000
+      internalID: 7344355077450934408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_16
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1104
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d64c8232e0739750800000000000000
+      internalID: 6310511619689170648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_17
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 983
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841325d5d97ca78d0800000000000000
+      internalID: -2847744335668956856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_18
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 957
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c363e85c322281b80800000000000000
+      internalID: -8423945565962881476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_19
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 978
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fa63d056f6b8e10800000000000000
+      internalID: 2200975322704686985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_20
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 894
+        width: 590
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801a3fb39deedb050800000000000000
+      internalID: 5818068910413685000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_21
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 861
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb8d878995004f10800000000000000
+      internalID: 2251805970647583725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_22
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 889
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfba505a7cadb660800000000000000
+      internalID: 7403263003801075645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_23
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 856
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8b732a132a84120800000000000000
+      internalID: 2398345135633447076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_24
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 850
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34aec91b186307020800000000000000
+      internalID: 2337428137263819331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_25
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 861
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8a9215f81c944c0800000000000000
+      internalID: -4302695147689629534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_26
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 861
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573da0a76784c5840800000000000000
+      internalID: 5214122142279062389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 82
+        width: 513
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d52b3bc31a8031e0800000000000000
+      internalID: -2220122798674991658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_28
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 29
+        width: 592
+        height: 665
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbe5aa6cdda02360800000000000000
+      internalID: 7142900171203275712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_29
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 609
+        width: 494
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463eac0994a3a7f60800000000000000
+      internalID: 8032796973004940132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_30
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 324
+        width: 644
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06ce4ca602012420800000000000000
+      internalID: 2603364287280760330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_31
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 156
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bf573949380da70800000000000000
+      internalID: 8849717941935405969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_32
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 177
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2047dd074b291de50800000000000000
+      internalID: 6832403413383083010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_33
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 183
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d446bbf0e680cbf90800000000000000
+      internalID: -6936660057254042547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_34
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 174
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52a3c122e8bc6060800000000000000
+      internalID: 6948131606494421597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_35
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 180
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1aeff1806cb73990800000000000000
+      internalID: -7406243939503576546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_36
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 31
+        width: 640
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbc6f97d612eb570800000000000000
+      internalID: 8484255502093962161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_37
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 144
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f8531d78f3be160800000000000000
+      internalID: 7055803093769097077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_38
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 132
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8ce44bb213f7370800000000000000
+      internalID: 8322424700182382816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_39
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 60
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c45b7a4af35b7450800000000000000
+      internalID: 6087551655777883336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_40
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 88
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7eaf810e4a02e40800000000000000
+      internalID: 5629680816611846127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_41
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 77
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07660980802211620800000000000000
+      internalID: 2743011065944106608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_42
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 71
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b59549c24ebc9630800000000000000
+      internalID: 3935229368468870580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_43
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 80
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b7dc815cfd4c600800000000000000
+      internalID: 487760697280527192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_44
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 74
+        width: 61
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3408a366faac62d40800000000000000
+      internalID: 5559353644718653507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_45
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 60
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5668c16a8d51eae40800000000000000
+      internalID: 5669493001150039653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Axel Storm_46
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 60
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de339aac814e15030800000000000000
+      internalID: 3481814782064538605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Axel Storm_0: 6002096375876220907
+      Axel Storm_1: 7278519447921542042
+      Axel Storm_10: -6560331539955922979
+      Axel Storm_11: -7827387616080038138
+      Axel Storm_12: -1074249240249271150
+      Axel Storm_13: 5896257086352264783
+      Axel Storm_14: 3263923150592532891
+      Axel Storm_15: 7344355077450934408
+      Axel Storm_16: 6310511619689170648
+      Axel Storm_17: -2847744335668956856
+      Axel Storm_18: -8423945565962881476
+      Axel Storm_19: 2200975322704686985
+      Axel Storm_2: 1064522804860508612
+      Axel Storm_20: 5818068910413685000
+      Axel Storm_21: 2251805970647583725
+      Axel Storm_22: 7403263003801075645
+      Axel Storm_23: 2398345135633447076
+      Axel Storm_24: 2337428137263819331
+      Axel Storm_25: -4302695147689629534
+      Axel Storm_26: 5214122142279062389
+      Axel Storm_27: -2220122798674991658
+      Axel Storm_28: 7142900171203275712
+      Axel Storm_29: 8032796973004940132
+      Axel Storm_3: -5709021101388197075
+      Axel Storm_30: 2603364287280760330
+      Axel Storm_31: 8849717941935405969
+      Axel Storm_32: 6832403413383083010
+      Axel Storm_33: -6936660057254042547
+      Axel Storm_34: 6948131606494421597
+      Axel Storm_35: -7406243939503576546
+      Axel Storm_36: 8484255502093962161
+      Axel Storm_37: 7055803093769097077
+      Axel Storm_38: 8322424700182382816
+      Axel Storm_39: 6087551655777883336
+      Axel Storm_4: -5843289557059347324
+      Axel Storm_40: 5629680816611846127
+      Axel Storm_41: 2743011065944106608
+      Axel Storm_42: 3935229368468870580
+      Axel Storm_43: 487760697280527192
+      Axel Storm_44: 5559353644718653507
+      Axel Storm_45: 5669493001150039653
+      Axel Storm_46: 3481814782064538605
+      Axel Storm_5: -2383201319650564955
+      Axel Storm_6: -8613468106292911033
+      Axel Storm_7: 6760739668667844393
+      Axel Storm_8: 2846491654144164707
+      Axel Storm_9: 7240466125121351851
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

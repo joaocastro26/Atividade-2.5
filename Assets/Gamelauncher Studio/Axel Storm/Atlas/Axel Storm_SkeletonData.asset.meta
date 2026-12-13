@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 07da718e661202a4d9d49df5d60fb644
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 410772
+  packageName: Axel Storm - 2D Animated Character (Spine)
+  packageVersion: 1.0.0.1
+  assetPath: Assets/Gamelauncher Studio/Axel Storm/Atlas/Axel Storm_SkeletonData.asset
+  uploadId: 1003740
